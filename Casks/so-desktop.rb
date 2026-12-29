@@ -8,13 +8,10 @@ cask "so-desktop" do
   desc "Search local files and folders with Tauri, GPUI, or Makepad"
   homepage "https://github.com/dylankyc/so"
 
-  conflicts_with cask: ["dylankyc/tap/so-gpui", "dylankyc/tap/so-tauri"]
+  depends_on cask: "dylankyc/tap/so-gpui"
+  depends_on cask: "dylankyc/tap/so-makepad"
+  depends_on cask: "dylankyc/tap/so-tauri"
   depends_on macos: :ventura
 
-  app "so-#{version}-macos-universal/so.app"
-  app "so-#{version}-macos-universal/so GPUI.app"
-  app "so-#{version}-macos-universal/so Makepad.app"
-  binary "so-#{version}-macos-universal/so.app/Contents/MacOS/so-tauri"
-  binary "so-#{version}-macos-universal/so GPUI.app/Contents/MacOS/so-gpui"
-  binary "so-#{version}-macos-universal/so.app/Contents/MacOS/so-tauri", target: "so-desktop"
+  binary "#{appdir}/so.app/Contents/MacOS/so-tauri", target: "so-desktop"
 end

@@ -8,7 +8,6 @@ cask "so-gpui" do
   desc "Search local files and folders with GPUI"
   homepage "https://github.com/dylankyc/so"
 
-  conflicts_with cask: "dylankyc/tap/so-desktop"
   depends_on macos: :ventura
 
   app "so-#{version}-macos-universal/so GPUI.app"
