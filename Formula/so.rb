@@ -3,6 +3,7 @@ class So < Formula
   desc "Search local files and folders by name"
   homepage "https://github.com/dylankyc/so"
   version "0.2.0"
+  revision 1
 
   on_macos do
     url "https://github.com/dylankyc/so/releases/download/v0.2.0/so-0.2.0-macos-universal.zip"
@@ -22,12 +23,11 @@ class So < Formula
   end
 
   def install
-    bin.install "so", "so-tui"
+    bin.install "so"
     pkgshare.install "START_HERE.txt", "THIRD_PARTY_NOTICES.txt"
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/so --version")
-    assert_match version.to_s, shell_output("#{bin}/so-tui --version")
   end
 end
