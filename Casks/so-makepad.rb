@@ -1,7 +1,7 @@
 # Generated for dylankyc/so binary releases.
 cask "so-makepad" do
-  version "0.2.0"
-  sha256 "4d8e3fa30970c6bd22704e7403788060fb775c3b5deb35791388d9bd12568019"
+  version "0.2.1"
+  sha256 "4ea72189031b5eaef6c493c7b38dd4d4dd5d7509048004587dd657c49bd17ee9"
 
   url "https://github.com/dylankyc/so/releases/download/v#{version}/so-#{version}-macos-universal.zip"
   name "so Makepad"
