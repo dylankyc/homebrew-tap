@@ -2,14 +2,14 @@ class Eye < Formula
   desc "Browse and search local coding agent sessions"
   homepage "https://github.com/dylankyc/eye"
   if OS.mac?
-    url "https://github.com/dylankyc/eye/releases/download/v0.2.8/eye-aarch64-apple-darwin.tar.gz"
-    sha256 "d6d66f63b044201e9f3fa29a88ec741591fb92b50a03b3ae1b92eb859fc1f50a"
+    url "https://github.com/dylankyc/eye/releases/download/v0.2.9/eye-aarch64-apple-darwin.tar.gz"
+    sha256 "86c4271f6c81eeddf1490c48463baca4e48c071e7135cf0fecc40f6030230498"
   elsif Hardware::CPU.arm?
-    url "https://github.com/dylankyc/eye/releases/download/v0.2.8/eye-aarch64-unknown-linux-musl.tar.gz"
-    sha256 "b0aab9e3028e5e7d994f6a8e6bd942cd0fb3b4c19cee2169ed8915f7146c2e29"
+    url "https://github.com/dylankyc/eye/releases/download/v0.2.9/eye-aarch64-unknown-linux-musl.tar.gz"
+    sha256 "fd660a9b02b1e787ade2e772a5045494970d407449457d0dd3d57e7be1c6da86"
   else
-    url "https://github.com/dylankyc/eye/releases/download/v0.2.8/eye-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "7f9b03e1aba3716c7fc004aa717e7101278efcf7f49905187ba60219eb7a963e"
+    url "https://github.com/dylankyc/eye/releases/download/v0.2.9/eye-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "2229ccefbe529e3ebf3f5a706a0f8e13e1b7b534ebae34d97f5fdeb19de59fdf"
   end
   license :cannot_represent
 
